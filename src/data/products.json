@@ -15,14 +15,14 @@
       { "name": "Burnt Terracotta", "hex": "#D9541E" },
       { "name": "Stone Taupe", "hex": "#A99B88" }
     ],
-    "image": "/src/assets/images/chicx_hero_center_1796156299725.jpg",
+    "image": "src/assets/images/chicx_hero_center_1796156299725.jpg",
     "imageClass": "object-top",
-    "hoverImage": "/src/assets/images/chicx_hero_center_1796156299725.jpg",
+    "hoverImage": "src/assets/images/chicx_hero_center_1796156299725.jpg",
     "hoverImageClass": "object-center scale-110 brightness-95 contrast-105",
     "gallery": [
-      { "src": "/src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Obsidian Trench front studio view", "className": "object-top" },
-      { "src": "/src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Obsidian Trench lapel and knit detail", "className": "object-center scale-125" },
-      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Alternate seasonal styling", "className": "object-top" }
+      { "src": "src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Obsidian Trench front studio view", "className": "object-top" },
+      { "src": "src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Obsidian Trench lapel and knit detail", "className": "object-center scale-125" },
+      { "src": "src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Alternate seasonal styling", "className": "object-top" }
     ],
     "description": "Tailored from heavyweight brushed Italian wool gabardine with sculpted storm flaps, dropped shoulders, and an elongated tie waist built for effortless layering.",
     "details": [
@@ -51,14 +51,14 @@
       { "name": "Onyx", "hex": "#171719" },
       { "name": "Warm Sand", "hex": "#C8B8A2" }
     ],
-    "image": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg",
+    "image": "src/assets/images/chicx_women_terracotta_1796156302960.jpg",
     "imageClass": "object-top",
-    "hoverImage": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg",
+    "hoverImage": "src/assets/images/chicx_women_terracotta_1796156302960.jpg",
     "hoverImageClass": "object-[50%_28%] scale-120",
     "gallery": [
-      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Terracotta Sculpted Blazer full editorial view", "className": "object-top" },
-      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Structured shoulder closeup", "className": "object-[50%_24%] scale-125" },
-      { "src": "/src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Layered outerwear pairing", "className": "object-top" }
+      { "src": "src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Terracotta Sculpted Blazer full editorial view", "className": "object-top" },
+      { "src": "src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Structured shoulder closeup", "className": "object-[50%_24%] scale-125" },
+      { "src": "src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Layered outerwear pairing", "className": "object-top" }
     ],
     "description": "An assertive peak-lapel silhouette cut from dry-hand double-faced wool in our signature burnt terracotta dye, balanced with clean welt pockets.",
     "details": [
@@ -87,14 +87,14 @@
       { "name": "Graphite", "hex": "#343538" },
       { "name": "Espresso", "hex": "#3B2D26" }
     ],
-    "image": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg",
+    "image": "src/assets/images/chicx_men_tailoring_1796156300748.jpg",
     "imageClass": "object-top",
-    "hoverImage": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg",
+    "hoverImage": "src/assets/images/chicx_men_tailoring_1796156300748.jpg",
     "hoverImageClass": "object-[50%_30%] scale-115",
     "gallery": [
-      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Oatmeal Architectural Overcoat full length", "className": "object-top" },
-      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Brushed wool drape texture", "className": "object-[50%_26%] scale-125" },
-      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Contemporary menswear pairing", "className": "object-top" }
+      { "src": "src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Oatmeal Architectural Overcoat full length", "className": "object-top" },
+      { "src": "src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Brushed wool drape texture", "className": "object-[50%_26%] scale-125" },
+      { "src": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Contemporary menswear pairing", "className": "object-top" }
     ],
     "description": "Minimalist single-breasted overcoat crafted in double-brushed oatmeal melton wool with a generous drop-shoulder drape and concealed placket.",
     "details": [
@@ -123,14 +123,14 @@
       { "name": "Washed Onyx", "hex": "#1F1F22" },
       { "name": "Slate", "hex": "#4E555B" }
     ],
-    "image": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "image": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
     "imageClass": "object-top",
-    "hoverImage": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "hoverImage": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
     "hoverImageClass": "object-[50%_25%] scale-120",
     "gallery": [
-      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Washed Calfskin Flight Bomber studio look", "className": "object-top" },
-      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Patina calfskin leather sleeve pocket detail", "className": "object-[50%_25%] scale-125" },
-      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Outerwear collection view", "className": "object-top" }
+      { "src": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Washed Calfskin Flight Bomber studio look", "className": "object-top" },
+      { "src": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Patina calfskin leather sleeve pocket detail", "className": "object-[50%_25%] scale-125" },
+      { "src": "src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Outerwear collection view", "className": "object-top" }
     ],
     "description": "Boxy cropped flight jacket in vegetable-tanned tumbled calfskin featuring subtle hand-rubbed patina, heavyweight ribbed trim, and brushed gunmetal two-way hardware.",
     "details": [
@@ -159,13 +159,13 @@
       { "name": "Espresso", "hex": "#3B2D26" },
       { "name": "Stone", "hex": "#B7A99A" }
     ],
-    "image": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "image": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
     "imageClass": "object-center",
-    "hoverImage": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "hoverImage": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
     "hoverImageClass": "object-[46%_40%] scale-120",
     "gallery": [
-      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Monolith Sculpted Top-Handle Bag on travertine", "className": "object-center" },
-      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Tubular leather handle detail", "className": "object-[46%_32%] scale-130" }
+      { "src": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Monolith Sculpted Top-Handle Bag on travertine", "className": "object-center" },
+      { "src": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Tubular leather handle detail", "className": "object-[46%_32%] scale-130" }
     ],
     "description": "Architectural trapezoid silhouette crafted from smooth Italian box calfskin with a padded tubular handle, geometric bottom seam, and detachable crossbody strap.",
     "details": [
@@ -194,13 +194,13 @@
       { "name": "Matte Black", "hex": "#161618" },
       { "name": "Clay", "hex": "#8D7B6C" }
     ],
-    "image": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
+    "image": "src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
     "imageClass": "object-[24%_55%]",
-    "hoverImage": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
+    "hoverImage": "src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
     "hoverImageClass": "object-[22%_60%] scale-120",
     "gallery": [
-      { "src": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Brutalist Lug-Sole Chelsea Boot on plinth", "className": "object-[24%_55%]" },
-      { "src": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Pebbled leather grain and chunky tread", "className": "object-[22%_65%] scale-130" }
+      { "src": "src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Brutalist Lug-Sole Chelsea Boot on plinth", "className": "object-[24%_55%]" },
+      { "src": "src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Pebbled leather grain and chunky tread", "className": "object-[22%_65%] scale-130" }
     ],
     "description": "Hand-lasted pebbled calfskin Chelsea boots set on a custom Vibram-grade lugged outsole with reinforced double pull tabs and tonal elasticated gussets.",
     "details": [
@@ -228,13 +228,13 @@
       { "name": "Bone White", "hex": "#E7E1D6" },
       { "name": "Charcoal", "hex": "#2A2B2E" }
     ],
-    "image": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
+    "image": "src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
     "imageClass": "object-[82%_55%] scale-110",
-    "hoverImage": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
+    "hoverImage": "src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
     "hoverImageClass": "object-[80%_58%] scale-125",
     "gallery": [
-      { "src": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Bone Suede Sculpted Trainer side profile", "className": "object-[82%_55%] scale-110" },
-      { "src": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Full footwear collection comparison", "className": "object-center" }
+      { "src": "src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Bone Suede Sculpted Trainer side profile", "className": "object-[82%_55%] scale-110" },
+      { "src": "src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Full footwear collection comparison", "className": "object-center" }
     ],
     "description": "Low-profile minimalist court trainer constructed from tonal water-repellent bone suede panels mounted on an elevated sculpted cupsole.",
     "details": [
@@ -264,13 +264,13 @@
       { "name": "Obsidian", "hex": "#161618" },
       { "name": "Oat", "hex": "#CFC4B4" }
     ],
-    "image": "/src/assets/images/chicx_hero_center_1796156299725.jpg",
+    "image": "src/assets/images/chicx_hero_center_1796156299725.jpg",
     "imageClass": "object-[50%_38%] scale-135",
-    "hoverImage": "/src/assets/images/chicx_hero_center_1796156299725.jpg",
+    "hoverImage": "src/assets/images/chicx_hero_center_1796156299725.jpg",
     "hoverImageClass": "object-top",
     "gallery": [
-      { "src": "/src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Sienna Ribbed Merino Turtleneck layered view", "className": "object-[50%_38%] scale-135" },
-      { "src": "/src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Full styled silhouette", "className": "object-top" }
+      { "src": "src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Sienna Ribbed Merino Turtleneck layered view", "className": "object-[50%_38%] scale-135" },
+      { "src": "src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Full styled silhouette", "className": "object-top" }
     ],
     "description": "Fine-gauge 7-needle vertical rib turtleneck spun from extrafine Australian merino wool in warm burnt sienna for close-fitting thermal layering.",
     "details": [
@@ -299,13 +299,13 @@
       { "name": "Dark Tortoise", "hex": "#54351E" },
       { "name": "Matte Onyx", "hex": "#19191B" }
     ],
-    "image": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "image": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
     "imageClass": "object-[46%_76%] scale-145",
-    "hoverImage": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "hoverImage": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
     "hoverImageClass": "object-center",
     "gallery": [
-      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Verona Tortoise Acetate Eyewear closeup", "className": "object-[46%_76%] scale-145" },
-      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Accessories capsule on stone", "className": "object-center" }
+      { "src": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Verona Tortoise Acetate Eyewear closeup", "className": "object-[46%_76%] scale-145" },
+      { "src": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Accessories capsule on stone", "className": "object-center" }
     ],
     "description": "Hand-polished Mazzucchelli cellulose acetate sunglasses with keyhole bridge, five-barrel stainless hinges, and anti-reflective mineral green UV400 lenses.",
     "details": [
@@ -333,13 +333,13 @@
       { "name": "Brushed Silver", "hex": "#C8CACC" },
       { "name": "Aged Pewter", "hex": "#6E7075" }
     ],
-    "image": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "image": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
     "imageClass": "object-[76%_74%] scale-150",
-    "hoverImage": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "hoverImage": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
     "hoverImageClass": "object-center",
     "gallery": [
-      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Hammered Brushed Silver Cuff macro view", "className": "object-[76%_74%] scale-150" },
-      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Studio table styling", "className": "object-center" }
+      { "src": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Hammered Brushed Silver Cuff macro view", "className": "object-[76%_74%] scale-150" },
+      { "src": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Studio table styling", "className": "object-center" }
     ],
     "description": "Wide concave architectural wrist cuff hand-forged in recycled 925 sterling silver with subtle linear brushing and softened interior edges.",
     "details": [
@@ -368,13 +368,13 @@
       { "name": "Storm Slate", "hex": "#5C656C" },
       { "name": "Matte Black", "hex": "#1B1B1D" }
     ],
-    "image": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "image": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
     "imageClass": "object-[50%_78%] scale-120",
-    "hoverImage": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "hoverImage": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
     "hoverImageClass": "object-top",
     "gallery": [
-      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Slate Belted Parachute Trouser silhouette", "className": "object-[50%_78%] scale-120" },
-      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Full outfit editorial styling", "className": "object-top" }
+      { "src": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Slate Belted Parachute Trouser silhouette", "className": "object-[50%_78%] scale-120" },
+      { "src": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Full outfit editorial styling", "className": "object-top" }
     ],
     "description": "Wide-cut technical cotton-nylon trousers engineered with deep front double pleats, articulated knees, and adjustable ankle cinch tabs.",
     "details": [
@@ -403,13 +403,13 @@
       { "name": "Charcoal", "hex": "#38393E" },
       { "name": "Sand", "hex": "#C8B8A2" }
     ],
-    "image": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg",
+    "image": "src/assets/images/chicx_women_terracotta_1796156302960.jpg",
     "imageClass": "object-[50%_80%] scale-125",
-    "hoverImage": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg",
+    "hoverImage": "src/assets/images/chicx_women_terracotta_1796156302960.jpg",
     "hoverImageClass": "object-top",
     "gallery": [
-      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Fluid Noir High-Waist Trouser full leg", "className": "object-[50%_80%] scale-125" },
-      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Paired with terracotta blazer", "className": "object-top" }
+      { "src": "src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Fluid Noir High-Waist Trouser full leg", "className": "object-[50%_80%] scale-125" },
+      { "src": "src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Paired with terracotta blazer", "className": "object-top" }
     ],
     "description": "Elongating high-rise column trousers tailored in crease-resistant virgin wool twill with razor-sharp pressed center creases and concealed hook closure.",
     "details": [
@@ -438,13 +438,13 @@
       { "name": "Heather Graphite", "hex": "#3E4044" },
       { "name": "Onyx", "hex": "#171719" }
     ],
-    "image": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg",
+    "image": "src/assets/images/chicx_men_tailoring_1796156300748.jpg",
     "imageClass": "object-[50%_75%] scale-125",
-    "hoverImage": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg",
+    "hoverImage": "src/assets/images/chicx_men_tailoring_1796156300748.jpg",
     "hoverImageClass": "object-top",
     "gallery": [
-      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Graphite Wide-Leg Flannel Trouser drape", "className": "object-[50%_75%] scale-125" },
-      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Full menswear look", "className": "object-top" }
+      { "src": "src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Graphite Wide-Leg Flannel Trouser drape", "className": "object-[50%_75%] scale-125" },
+      { "src": "src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Full menswear look", "className": "object-top" }
     ],
     "description": "Softly draped wide-leg trousers milled in brushed Vitale Barberis flannel wool, tailored with a relaxed mid-rise and clean plain front.",
     "details": [
@@ -473,13 +473,13 @@
       { "name": "Washed Charcoal", "hex": "#2B2C2F" },
       { "name": "Rust", "hex": "#C44D1E" }
     ],
-    "image": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "image": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
     "imageClass": "object-[50%_24%] scale-140 saturate-90",
-    "hoverImage": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "hoverImage": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
     "hoverImageClass": "object-top",
     "gallery": [
-      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Heavyweight Oatmeal Loopback Hoodie layered", "className": "object-[50%_24%] scale-140" },
-      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Full bomber layering look", "className": "object-top" }
+      { "src": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Heavyweight Oatmeal Loopback Hoodie layered", "className": "object-[50%_24%] scale-140" },
+      { "src": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Full bomber layering look", "className": "object-top" }
     ],
     "description": "540gsm organic French terry hoodie garment-dyed in raw unbleached oatmeal, finished with a double-layered structured hood and zero drawstrings.",
     "details": [
@@ -507,13 +507,13 @@
       { "name": "Pitch Black", "hex": "#121213" },
       { "name": "Stone", "hex": "#A89E91" }
     ],
-    "image": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg",
+    "image": "src/assets/images/chicx_men_tailoring_1796156300748.jpg",
     "imageClass": "object-[50%_28%] scale-145",
-    "hoverImage": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg",
+    "hoverImage": "src/assets/images/chicx_men_tailoring_1796156300748.jpg",
     "hoverImageClass": "object-top grayscale-[25%]",
     "gallery": [
-      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Noir Fisherman Rib Mockneck closeup", "className": "object-[50%_28%] scale-145" },
-      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Paired under oatmeal overcoat", "className": "object-top" }
+      { "src": "src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Noir Fisherman Rib Mockneck closeup", "className": "object-[50%_28%] scale-145" },
+      { "src": "src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Paired under oatmeal overcoat", "className": "object-top" }
     ],
     "description": "Dense 5-gauge fisherman rib mockneck knitted in lofty merino-cashmere yarn for tactile depth beneath tailored coats or worn solo.",
     "details": [
@@ -542,13 +542,13 @@
       { "name": "Onyx Leather", "hex": "#151517" },
       { "name": "Espresso", "hex": "#3D2B22" }
     ],
-    "image": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg",
+    "image": "src/assets/images/chicx_women_terracotta_1796156302960.jpg",
     "imageClass": "object-bottom scale-145",
-    "hoverImage": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
+    "hoverImage": "src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
     "hoverImageClass": "object-[24%_55%]",
     "gallery": [
-      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Vesper Pointed Leather Ankle Boot styled", "className": "object-bottom scale-145" },
-      { "src": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Editorial studio leather study", "className": "object-left" }
+      { "src": "src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Vesper Pointed Leather Ankle Boot styled", "className": "object-bottom scale-145" },
+      { "src": "src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Editorial studio leather study", "className": "object-left" }
     ],
     "description": "Sharp architectural pointed-toe ankle boot cut from supple Italian lambskin with an angled 55mm architectural kitten-block heel.",
     "details": [
@@ -577,13 +577,13 @@
       { "name": "Triple Black", "hex": "#141416" },
       { "name": "Ash", "hex": "#7D7C7A" }
     ],
-    "image": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "image": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
     "imageClass": "object-bottom scale-150",
-    "hoverImage": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
+    "hoverImage": "src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
     "hoverImageClass": "object-center",
     "gallery": [
-      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Terrain Lug Tactical Sneaker worn", "className": "object-bottom scale-150" },
-      { "src": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Footwear archive comparison", "className": "object-center" }
+      { "src": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Terrain Lug Tactical Sneaker worn", "className": "object-bottom scale-150" },
+      { "src": "src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Footwear archive comparison", "className": "object-center" }
     ],
     "description": "Aggressive trail-inspired urban sneaker featuring ballistic ripstop mesh, tonal nubuck overlays, and an exaggerated sculpted wrap-around rubber sole.",
     "details": [
@@ -612,13 +612,13 @@
       { "name": "Ash Monochrome", "hex": "#4A4B4E" },
       { "name": "Noir", "hex": "#131315" }
     ],
-    "image": "/src/assets/images/chicx_hero_center_1796156299725.jpg",
+    "image": "src/assets/images/chicx_hero_center_1796156299725.jpg",
     "imageClass": "object-top grayscale contrast-110",
-    "hoverImage": "/src/assets/images/chicx_hero_center_1796156299725.jpg",
+    "hoverImage": "src/assets/images/chicx_hero_center_1796156299725.jpg",
     "hoverImageClass": "object-center grayscale contrast-125 scale-110",
     "gallery": [
-      { "src": "/src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Monochrome Storm Belted Coat editorial", "className": "object-top grayscale contrast-110" },
-      { "src": "/src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Detail of belted waist", "className": "object-center grayscale scale-125" }
+      { "src": "src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Monochrome Storm Belted Coat editorial", "className": "object-top grayscale contrast-110" },
+      { "src": "src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Detail of belted waist", "className": "object-center grayscale scale-125" }
     ],
     "description": "Limited monochrome capsule edition of our signature belted trench, cut in brushed charcoal herringbone wool with oversized storm lapels.",
     "details": [
@@ -647,13 +647,13 @@
       { "name": "Obsidian", "hex": "#18181B" },
       { "name": "Warm Taupe", "hex": "#9E8F7E" }
     ],
-    "image": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg",
+    "image": "src/assets/images/chicx_women_terracotta_1796156302960.jpg",
     "imageClass": "object-top grayscale contrast-115",
-    "hoverImage": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg",
+    "hoverImage": "src/assets/images/chicx_women_terracotta_1796156302960.jpg",
     "hoverImageClass": "object-[50%_26%] grayscale scale-115",
     "gallery": [
-      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Atelier Noir Structured Blazer portrait", "className": "object-top grayscale contrast-115" },
-      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Double breasted tailoring detail", "className": "object-[50%_30%] grayscale scale-125" }
+      { "src": "src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Atelier Noir Structured Blazer portrait", "className": "object-top grayscale contrast-115" },
+      { "src": "src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Double breasted tailoring detail", "className": "object-[50%_30%] grayscale scale-125" }
     ],
     "description": "Sharp evening-to-day tailored jacket sculpted in pitch-black barathea wool with elongated sleeves, architectural shoulder line, and matte corozo buttons.",
     "details": [
@@ -682,13 +682,13 @@
       { "name": "Jet Black", "hex": "#131315" },
       { "name": "Taupe", "hex": "#8C7F72" }
     ],
-    "image": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "image": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
     "imageClass": "object-[50%_38%] grayscale contrast-110 scale-110",
-    "hoverImage": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "hoverImage": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
     "hoverImageClass": "object-center grayscale",
     "gallery": [
-      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Axis Structured Leather Folio studio view", "className": "object-[50%_38%] grayscale contrast-110 scale-110" },
-      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Hardware and stone styling", "className": "object-center" }
+      { "src": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Axis Structured Leather Folio studio view", "className": "object-[50%_38%] grayscale contrast-110 scale-110" },
+      { "src": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Hardware and stone styling", "className": "object-center" }
     ],
     "description": "Slim architectural leather carryall with crisp edge-painted seams, hidden exterior slip pocket, and minimalist brushed nickel hardware.",
     "details": [
@@ -717,13 +717,13 @@
       { "name": "Shadow Charcoal", "hex": "#2B2C2F" },
       { "name": "Stone", "hex": "#BEB2A1" }
     ],
-    "image": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg",
+    "image": "src/assets/images/chicx_men_tailoring_1796156300748.jpg",
     "imageClass": "object-top grayscale contrast-115 brightness-90",
-    "hoverImage": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg",
+    "hoverImage": "src/assets/images/chicx_men_tailoring_1796156300748.jpg",
     "hoverImageClass": "object-[50%_30%] grayscale scale-115",
     "gallery": [
-      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Charcoal Monolith Wool Coat editorial", "className": "object-top grayscale contrast-115 brightness-90" },
-      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Wool texture detail", "className": "object-[50%_26%] grayscale scale-125" }
+      { "src": "src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Charcoal Monolith Wool Coat editorial", "className": "object-top grayscale contrast-115 brightness-90" },
+      { "src": "src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Wool texture detail", "className": "object-[50%_26%] grayscale scale-125" }
     ],
     "description": "Full-length double-faced wool overcoat dyed in deep architectural charcoal with minimal notch lapels and relaxed tailored drape.",
     "details": [
@@ -752,13 +752,13 @@
       { "name": "Graphite", "hex": "#2A2B2E" },
       { "name": "Burnt Umber", "hex": "#6D3B26" }
     ],
-    "image": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "image": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
     "imageClass": "object-top grayscale contrast-115",
-    "hoverImage": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "hoverImage": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
     "hoverImageClass": "object-[50%_25%] grayscale scale-120",
     "gallery": [
-      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Archive Technical Cropped Bomber studio", "className": "object-top grayscale contrast-115" },
-      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Cropped hem and pocket detail", "className": "object-[50%_30%] grayscale scale-125" }
+      { "src": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Archive Technical Cropped Bomber studio", "className": "object-top grayscale contrast-115" },
+      { "src": "src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Cropped hem and pocket detail", "className": "object-[50%_30%] grayscale scale-125" }
     ],
     "description": "Structured cropped silhouette cut from waxed Japanese technical twill with insulated baffles and matte oxidized metal zippers.",
     "details": [
@@ -787,13 +787,13 @@
       { "name": "Pitch Black", "hex": "#121213" },
       { "name": "Concrete", "hex": "#858585" }
     ],
-    "image": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
+    "image": "src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
     "imageClass": "object-center grayscale contrast-115",
-    "hoverImage": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
+    "hoverImage": "src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
     "hoverImageClass": "object-[24%_55%] grayscale scale-115",
     "gallery": [
-      { "src": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Atelier Monochrome Chelsea Boot on concrete", "className": "object-center grayscale contrast-115" },
-      { "src": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Side profile leather detail", "className": "object-[24%_55%] grayscale scale-120" }
+      { "src": "src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Atelier Monochrome Chelsea Boot on concrete", "className": "object-center grayscale contrast-115" },
+      { "src": "src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Side profile leather detail", "className": "object-[24%_55%] grayscale scale-120" }
     ],
     "description": "Monochrome architectural footwear capsule pairing storm-welted smooth calfskin uppers with an ultra-grippy sculpted commuter lug sole.",
     "details": [
@@ -821,13 +821,13 @@
       { "name": "Warm Gold Vermeil", "hex": "#C8A464" },
       { "name": "Brushed Silver", "hex": "#C8CACC" }
     ],
-    "image": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg",
+    "image": "src/assets/images/chicx_women_terracotta_1796156302960.jpg",
     "imageClass": "object-[50%_10%] scale-150",
-    "hoverImage": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "hoverImage": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
     "hoverImageClass": "object-[76%_74%] scale-140",
     "gallery": [
-      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Sculpted Vermeil Arch Hoops worn editorial", "className": "object-[50%_10%] scale-150" },
-      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Jewelry studio styling", "className": "object-[76%_74%] scale-140" }
+      { "src": "src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Sculpted Vermeil Arch Hoops worn editorial", "className": "object-[50%_10%] scale-150" },
+      { "src": "src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Jewelry studio styling", "className": "object-[76%_74%] scale-140" }
     ],
     "description": "Featherweight hollow-cast architectural hoops plated in thick 18k recycled gold vermeil over sterling silver with seamless hinge clasps.",
     "details": [

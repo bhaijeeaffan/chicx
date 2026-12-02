@@ -45,7 +45,7 @@ export const AboutPage: React.FC = () => {
             <div className="lg:col-span-6 grid grid-cols-2 gap-4 sm:gap-5">
               <div className="aspect-[3/4] overflow-hidden arch-frame border border-white/10">
                 <EditorialImage
-                  src="/src/assets/images/chicx_men_tailoring_1796156300748.jpg"
+                  src="src/assets/images/chicx_men_tailoring_1796156300748.jpg"
                   alt="CHICX Menswear Tailoring Studio"
                   priority
                   containerClassName="h-full w-full"
@@ -54,7 +54,7 @@ export const AboutPage: React.FC = () => {
               </div>
               <div className="mt-10 aspect-[3/4] overflow-hidden arch-frame border border-white/10">
                 <EditorialImage
-                  src="/src/assets/images/chicx_women_terracotta_1796156302960.jpg"
+                  src="src/assets/images/chicx_women_terracotta_1796156302960.jpg"
                   alt="CHICX Terracotta Blazer Atelier"
                   priority
                   containerClassName="h-full w-full"

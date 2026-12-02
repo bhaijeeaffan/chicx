@@ -422,7 +422,7 @@ export const HomePage: React.FC = () => {
                 <div className="relative grid grid-cols-2 gap-4 max-w-md w-full">
                   <div className="aspect-[3/4] overflow-hidden arch-frame border border-white/12">
                     <EditorialImage
-                      src="/src/assets/images/chicx_hero_center_1796156299725.jpg"
+                      src="src/assets/images/chicx_hero_center_1796156299725.jpg"
                       alt="Obsidian Trench on sale"
                       containerClassName="h-full w-full"
                       className="object-top"
@@ -430,7 +430,7 @@ export const HomePage: React.FC = () => {
                   </div>
                   <div className="mt-8 aspect-[3/4] overflow-hidden arch-frame border border-white/12">
                     <EditorialImage
-                      src="/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg"
+                      src="src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg"
                       alt="Washed Calfskin Bomber on sale"
                       containerClassName="h-full w-full"
                       className="object-top"
