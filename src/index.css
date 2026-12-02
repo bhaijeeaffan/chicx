@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #0b0b0c;
+  --bg-elevated: #121214;
+  --bg-surface: #18181b;
+  --bg-surface-hover: #202024;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --text-primary: #f7f7f8;
+  --text-secondary: #9a9a9f;
+  --text-tertiary: #6c6c72;
+  --accent-white: #ffffff;
+  --accent-orange: #d9541e;
+  --accent-orange-hover: #e4632f;
+  --radius-pill: 9999px;
+  --radius-arch: 999px 999px 16px 16px;
+  --radius-arch-pure: 999px 999px 0 0;
+  --radius-card: 24px;
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline: none;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--accent-orange);
+    outline-offset: 2px;
+  }
+}
+
+/* Arch silhouette shapes for hero & product cards */
+.arch-frame {
+  border-radius: 999px 999px 20px 20px;
+}
+
+.arch-frame-pure {
+  border-radius: 999px 999px 0 0;
+}
+
+/* Subtle hero diagonal spotlight */
+.hero-spotlight {
+  background:
+    radial-gradient(60% 48% at 50% 8%, rgba(255, 255, 255, 0.075) 0%, rgba(217, 84, 30, 0.045) 40%, rgba(11, 11, 12, 0) 76%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(11, 11, 12, 0) 45%, rgba(217, 84, 30, 0.035) 100%);
+}
+
+/* Glassmorphism surfaces */
+.glass-surface {
+  background: rgba(18, 18, 20, 0.56);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.glass-badge {
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+}
+
+/* Infinite marquee animation */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 30s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle shimmer for image skeletons */
+@keyframes skeleton-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #161619 25%, #232328 50%, #161619 75%);
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.6s ease-in-out infinite;
+}
+
+/* Custom dark range input */
+input[type="range"].chicx-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(255, 255, 255, 0.14);
+  height: 4px;
+  border-radius: 9999px;
+}
+
+input[type="range"].chicx-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2px solid #0b0b0c;
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].chicx-range::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  background: #d9541e;
+}
+
+/* Hide horizontal scrollbar on smooth carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle page transition */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+  .skeleton-shimmer {
+    animation: none;
+  }
+}

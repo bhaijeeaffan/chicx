@@ -1,0 +1,8 @@
+{
+  "name": "CHICX",
+  "description": "Modern dark editorial fashion e-commerce destination. Discover sculpted outerwear, contemporary tailoring, footwear, and curated seasonal capsules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,844 @@
+[
+  {
+    "id": "chx-001",
+    "slug": "obsidian-wool-trench-coat",
+    "name": "Obsidian Double-Breasted Trench",
+    "brand": "CHICX Atelier",
+    "category": "Women",
+    "price": 460,
+    "originalPrice": 580,
+    "rating": 4.9,
+    "reviewCount": 84,
+    "sizes": ["XS", "S", "M", "L"],
+    "colors": [
+      { "name": "Charcoal", "hex": "#2B2C2E" },
+      { "name": "Burnt Terracotta", "hex": "#D9541E" },
+      { "name": "Stone Taupe", "hex": "#A99B88" }
+    ],
+    "image": "/src/assets/images/chicx_hero_center_1796156299725.jpg",
+    "imageClass": "object-top",
+    "hoverImage": "/src/assets/images/chicx_hero_center_1796156299725.jpg",
+    "hoverImageClass": "object-center scale-110 brightness-95 contrast-105",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Obsidian Trench front studio view", "className": "object-top" },
+      { "src": "/src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Obsidian Trench lapel and knit detail", "className": "object-center scale-125" },
+      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Alternate seasonal styling", "className": "object-top" }
+    ],
+    "description": "Tailored from heavyweight brushed Italian wool gabardine with sculpted storm flaps, dropped shoulders, and an elongated tie waist built for effortless layering.",
+    "details": [
+      "80% Virgin Italian Wool, 20% Recycled Polyamide",
+      "Full cupro satin lining for fluid movement",
+      "Horn-effect matte buttons and removable storm belt",
+      "Relaxed architectural cut; take your normal size"
+    ],
+    "featured": true,
+    "trending": true,
+    "isNew": true,
+    "inStock": true
+  },
+  {
+    "id": "chx-002",
+    "slug": "terracotta-sculpted-blazer",
+    "name": "Terracotta Sculpted Double Blazer",
+    "brand": "CHICX Atelier",
+    "category": "Women",
+    "price": 340,
+    "rating": 4.8,
+    "reviewCount": 62,
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": [
+      { "name": "Burnt Orange", "hex": "#D9541E" },
+      { "name": "Onyx", "hex": "#171719" },
+      { "name": "Warm Sand", "hex": "#C8B8A2" }
+    ],
+    "image": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg",
+    "imageClass": "object-top",
+    "hoverImage": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg",
+    "hoverImageClass": "object-[50%_28%] scale-120",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Terracotta Sculpted Blazer full editorial view", "className": "object-top" },
+      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Structured shoulder closeup", "className": "object-[50%_24%] scale-125" },
+      { "src": "/src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Layered outerwear pairing", "className": "object-top" }
+    ],
+    "description": "An assertive peak-lapel silhouette cut from dry-hand double-faced wool in our signature burnt terracotta dye, balanced with clean welt pockets.",
+    "details": [
+      "100% RWS-Certified Merino Wool",
+      "Structured internal canvas shoulder pads",
+      "Double-breasted tonal matte button closure",
+      "Dry clean only"
+    ],
+    "featured": true,
+    "trending": true,
+    "isNew": true,
+    "inStock": true
+  },
+  {
+    "id": "chx-003",
+    "slug": "oatmeal-architectural-overcoat",
+    "name": "Oatmeal Architectural Overcoat",
+    "brand": "Vaelor",
+    "category": "Men",
+    "price": 490,
+    "rating": 4.9,
+    "reviewCount": 109,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": [
+      { "name": "Oatmeal", "hex": "#D2C5B0" },
+      { "name": "Graphite", "hex": "#343538" },
+      { "name": "Espresso", "hex": "#3B2D26" }
+    ],
+    "image": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg",
+    "imageClass": "object-top",
+    "hoverImage": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg",
+    "hoverImageClass": "object-[50%_30%] scale-115",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Oatmeal Architectural Overcoat full length", "className": "object-top" },
+      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Brushed wool drape texture", "className": "object-[50%_26%] scale-125" },
+      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Contemporary menswear pairing", "className": "object-top" }
+    ],
+    "description": "Minimalist single-breasted overcoat crafted in double-brushed oatmeal melton wool with a generous drop-shoulder drape and concealed placket.",
+    "details": [
+      "90% Virgin Wool, 10% Cashmere blend",
+      "Unstructured clean-seam interior finishing",
+      "Deep angled welt pockets + two interior pockets",
+      "Designed for relaxed layering over heavy knits"
+    ],
+    "featured": true,
+    "trending": true,
+    "isNew": true,
+    "inStock": true
+  },
+  {
+    "id": "chx-004",
+    "slug": "distressed-leather-flight-bomber",
+    "name": "Washed Calfskin Flight Bomber",
+    "brand": "Kuro Studio",
+    "category": "Men",
+    "price": 520,
+    "originalPrice": 680,
+    "rating": 4.9,
+    "reviewCount": 71,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": [
+      { "name": "Washed Onyx", "hex": "#1F1F22" },
+      { "name": "Slate", "hex": "#4E555B" }
+    ],
+    "image": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "imageClass": "object-top",
+    "hoverImage": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "hoverImageClass": "object-[50%_25%] scale-120",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Washed Calfskin Flight Bomber studio look", "className": "object-top" },
+      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Patina calfskin leather sleeve pocket detail", "className": "object-[50%_25%] scale-125" },
+      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Outerwear collection view", "className": "object-top" }
+    ],
+    "description": "Boxy cropped flight jacket in vegetable-tanned tumbled calfskin featuring subtle hand-rubbed patina, heavyweight ribbed trim, and brushed gunmetal two-way hardware.",
+    "details": [
+      "100% Full-Grain Vegetable-Tanned Calfskin",
+      "Quilted matte nylon lining for three-season warmth",
+      "Utility zip sleeve pocket and snap-flap front pockets",
+      "Two-way Swiss Excella zipper"
+    ],
+    "featured": true,
+    "trending": true,
+    "isNew": false,
+    "inStock": true
+  },
+  {
+    "id": "chx-005",
+    "slug": "monolith-top-handle-tote",
+    "name": "Monolith Sculpted Top-Handle Bag",
+    "brand": "Noir Form",
+    "category": "Accessories",
+    "price": 380,
+    "rating": 4.9,
+    "reviewCount": 95,
+    "sizes": ["OS"],
+    "colors": [
+      { "name": "Matte Black", "hex": "#141416" },
+      { "name": "Espresso", "hex": "#3B2D26" },
+      { "name": "Stone", "hex": "#B7A99A" }
+    ],
+    "image": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "imageClass": "object-center",
+    "hoverImage": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "hoverImageClass": "object-[46%_40%] scale-120",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Monolith Sculpted Top-Handle Bag on travertine", "className": "object-center" },
+      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Tubular leather handle detail", "className": "object-[46%_32%] scale-130" }
+    ],
+    "description": "Architectural trapezoid silhouette crafted from smooth Italian box calfskin with a padded tubular handle, geometric bottom seam, and detachable crossbody strap.",
+    "details": [
+      "100% Smooth Italian Box Calfskin",
+      "Suede-lined interior with magnetic bridge closure",
+      "Removable adjustable leather strap (drop 48cm)",
+      "Includes organic cotton dust bag"
+    ],
+    "featured": true,
+    "trending": true,
+    "isNew": true,
+    "inStock": true
+  },
+  {
+    "id": "chx-006",
+    "slug": "brutalist-lug-chelsea-boot",
+    "name": "Brutalist Lug-Sole Chelsea Boot",
+    "brand": "Solstice Lab",
+    "category": "Footwear",
+    "price": 310,
+    "originalPrice": 395,
+    "rating": 4.8,
+    "reviewCount": 128,
+    "sizes": ["39", "40", "41", "42", "43", "44", "45"],
+    "colors": [
+      { "name": "Matte Black", "hex": "#161618" },
+      { "name": "Clay", "hex": "#8D7B6C" }
+    ],
+    "image": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
+    "imageClass": "object-[24%_55%]",
+    "hoverImage": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
+    "hoverImageClass": "object-[22%_60%] scale-120",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Brutalist Lug-Sole Chelsea Boot on plinth", "className": "object-[24%_55%]" },
+      { "src": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Pebbled leather grain and chunky tread", "className": "object-[22%_65%] scale-130" }
+    ],
+    "description": "Hand-lasted pebbled calfskin Chelsea boots set on a custom Vibram-grade lugged outsole with reinforced double pull tabs and tonal elasticated gussets.",
+    "details": [
+      "Full-grain tumbled Italian calfskin upper",
+      "45mm custom lightweight architectural rubber lug sole",
+      "Cushioned calf-leather footbed",
+      "Handcrafted in Portugal"
+    ],
+    "featured": true,
+    "trending": true,
+    "isNew": false,
+    "inStock": true
+  },
+  {
+    "id": "chx-007",
+    "slug": "bone-suede-court-trainer",
+    "name": "Bone Suede Sculpted Trainer",
+    "brand": "Solstice Lab",
+    "category": "Footwear",
+    "price": 245,
+    "rating": 4.7,
+    "reviewCount": 91,
+    "sizes": ["38", "39", "40", "41", "42", "43", "44"],
+    "colors": [
+      { "name": "Bone White", "hex": "#E7E1D6" },
+      { "name": "Charcoal", "hex": "#2A2B2E" }
+    ],
+    "image": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
+    "imageClass": "object-[82%_55%] scale-110",
+    "hoverImage": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
+    "hoverImageClass": "object-[80%_58%] scale-125",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Bone Suede Sculpted Trainer side profile", "className": "object-[82%_55%] scale-110" },
+      { "src": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Full footwear collection comparison", "className": "object-center" }
+    ],
+    "description": "Low-profile minimalist court trainer constructed from tonal water-repellent bone suede panels mounted on an elevated sculpted cupsole.",
+    "details": [
+      "Water-repellent Italian calf suede upper",
+      "Waxed organic cotton flat laces",
+      "35mm elevated tonal cupsole with stitched sidewall",
+      "Breathable perforated leather lining"
+    ],
+    "featured": false,
+    "trending": true,
+    "isNew": true,
+    "inStock": true
+  },
+  {
+    "id": "chx-008",
+    "slug": "sienna-ribbed-merino-turtleneck",
+    "name": "Sienna Ribbed Merino Turtleneck",
+    "brand": "CHICX Atelier",
+    "category": "Women",
+    "price": 185,
+    "originalPrice": 230,
+    "rating": 4.9,
+    "reviewCount": 54,
+    "sizes": ["XS", "S", "M", "L"],
+    "colors": [
+      { "name": "Burnt Sienna", "hex": "#B44B1E" },
+      { "name": "Obsidian", "hex": "#161618" },
+      { "name": "Oat", "hex": "#CFC4B4" }
+    ],
+    "image": "/src/assets/images/chicx_hero_center_1796156299725.jpg",
+    "imageClass": "object-[50%_38%] scale-135",
+    "hoverImage": "/src/assets/images/chicx_hero_center_1796156299725.jpg",
+    "hoverImageClass": "object-top",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Sienna Ribbed Merino Turtleneck layered view", "className": "object-[50%_38%] scale-135" },
+      { "src": "/src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Full styled silhouette", "className": "object-top" }
+    ],
+    "description": "Fine-gauge 7-needle vertical rib turtleneck spun from extrafine Australian merino wool in warm burnt sienna for close-fitting thermal layering.",
+    "details": [
+      "100% Extrafine Merino Wool",
+      "High structured fold-over funnel collar",
+      "Tubular seamless cuffs and hem",
+      "Cold hand wash or dry clean"
+    ],
+    "featured": false,
+    "trending": true,
+    "isNew": false,
+    "inStock": true
+  },
+  {
+    "id": "chx-009",
+    "slug": "verona-acetate-eyewear",
+    "name": "Verona Tortoise Acetate Eyewear",
+    "brand": "Noir Form",
+    "category": "Accessories",
+    "price": 215,
+    "originalPrice": 265,
+    "rating": 4.8,
+    "reviewCount": 47,
+    "sizes": ["OS"],
+    "colors": [
+      { "name": "Dark Tortoise", "hex": "#54351E" },
+      { "name": "Matte Onyx", "hex": "#19191B" }
+    ],
+    "image": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "imageClass": "object-[46%_76%] scale-145",
+    "hoverImage": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "hoverImageClass": "object-center",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Verona Tortoise Acetate Eyewear closeup", "className": "object-[46%_76%] scale-145" },
+      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Accessories capsule on stone", "className": "object-center" }
+    ],
+    "description": "Hand-polished Mazzucchelli cellulose acetate sunglasses with keyhole bridge, five-barrel stainless hinges, and anti-reflective mineral green UV400 lenses.",
+    "details": [
+      "8mm Italian Mazzucchelli cured acetate",
+      "Carl Zeiss CR-39 UV400 tinted lenses",
+      "Five-barrel German silver hinges",
+      "Includes hard sculpted case and microfiber cloth"
+    ],
+    "featured": false,
+    "trending": false,
+    "isNew": true,
+    "inStock": true
+  },
+  {
+    "id": "chx-010",
+    "slug": "hammered-sterling-architect-cuff",
+    "name": "Hammered Brushed Silver Cuff",
+    "brand": "Noir Form",
+    "category": "Accessories",
+    "price": 195,
+    "rating": 4.9,
+    "reviewCount": 39,
+    "sizes": ["S/M", "M/L"],
+    "colors": [
+      { "name": "Brushed Silver", "hex": "#C8CACC" },
+      { "name": "Aged Pewter", "hex": "#6E7075" }
+    ],
+    "image": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "imageClass": "object-[76%_74%] scale-150",
+    "hoverImage": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "hoverImageClass": "object-center",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Hammered Brushed Silver Cuff macro view", "className": "object-[76%_74%] scale-150" },
+      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Studio table styling", "className": "object-center" }
+    ],
+    "description": "Wide concave architectural wrist cuff hand-forged in recycled 925 sterling silver with subtle linear brushing and softened interior edges.",
+    "details": [
+      "100% Recycled 925 Sterling Silver",
+      "Hand-brushed satin architectural finish",
+      "Width: 38mm; Weight: 52g",
+      "Hallmarked and numbered edition"
+    ],
+    "featured": false,
+    "trending": false,
+    "isNew": false,
+    "inStock": true
+  },
+  {
+    "id": "chx-011",
+    "slug": "slate-pleated-parachute-trouser",
+    "name": "Slate Belted Parachute Trouser",
+    "brand": "Kuro Studio",
+    "category": "Men",
+    "price": 235,
+    "originalPrice": 295,
+    "rating": 4.7,
+    "reviewCount": 64,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": [
+      { "name": "Storm Slate", "hex": "#5C656C" },
+      { "name": "Matte Black", "hex": "#1B1B1D" }
+    ],
+    "image": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "imageClass": "object-[50%_78%] scale-120",
+    "hoverImage": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "hoverImageClass": "object-top",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Slate Belted Parachute Trouser silhouette", "className": "object-[50%_78%] scale-120" },
+      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Full outfit editorial styling", "className": "object-top" }
+    ],
+    "description": "Wide-cut technical cotton-nylon trousers engineered with deep front double pleats, articulated knees, and adjustable ankle cinch tabs.",
+    "details": [
+      "65% Japanese Compact Cotton, 35% Technical Nylon",
+      "Water-resistant crisp matte hand-feel",
+      "Velcro-free brushed buckle ankle straps",
+      "Deep welt back pockets and slash front pockets"
+    ],
+    "featured": false,
+    "trending": false,
+    "isNew": true,
+    "inStock": true
+  },
+  {
+    "id": "chx-012",
+    "slug": "fluid-noir-column-trouser",
+    "name": "Fluid Noir High-Waist Trouser",
+    "brand": "CHICX Atelier",
+    "category": "Women",
+    "price": 240,
+    "rating": 4.8,
+    "reviewCount": 78,
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": [
+      { "name": "Deep Noir", "hex": "#121214" },
+      { "name": "Charcoal", "hex": "#38393E" },
+      { "name": "Sand", "hex": "#C8B8A2" }
+    ],
+    "image": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg",
+    "imageClass": "object-[50%_80%] scale-125",
+    "hoverImage": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg",
+    "hoverImageClass": "object-top",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Fluid Noir High-Waist Trouser full leg", "className": "object-[50%_80%] scale-125" },
+      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Paired with terracotta blazer", "className": "object-top" }
+    ],
+    "description": "Elongating high-rise column trousers tailored in crease-resistant virgin wool twill with razor-sharp pressed center creases and concealed hook closure.",
+    "details": [
+      "100% Virgin Tropical Wool",
+      "Elongated full-length straight leg",
+      "Concealed side seam zip and interior anchor button",
+      "Half-lined to the knee in breathable silk-blend"
+    ],
+    "featured": false,
+    "trending": false,
+    "isNew": false,
+    "inStock": true
+  },
+  {
+    "id": "chx-013",
+    "slug": "graphite-wide-flannel-trouser",
+    "name": "Graphite Wide-Leg Flannel Trouser",
+    "brand": "Vaelor",
+    "category": "Men",
+    "price": 260,
+    "originalPrice": 325,
+    "rating": 4.8,
+    "reviewCount": 53,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": [
+      { "name": "Heather Graphite", "hex": "#3E4044" },
+      { "name": "Onyx", "hex": "#171719" }
+    ],
+    "image": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg",
+    "imageClass": "object-[50%_75%] scale-125",
+    "hoverImage": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg",
+    "hoverImageClass": "object-top",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Graphite Wide-Leg Flannel Trouser drape", "className": "object-[50%_75%] scale-125" },
+      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Full menswear look", "className": "object-top" }
+    ],
+    "description": "Softly draped wide-leg trousers milled in brushed Vitale Barberis flannel wool, tailored with a relaxed mid-rise and clean plain front.",
+    "details": [
+      "100% Italian Brushed Wool Flannel (320gsm)",
+      "Relaxed straight-wide silhouette",
+      "Horn buttons and belt-looped waistband",
+      "Dry clean only"
+    ],
+    "featured": false,
+    "trending": false,
+    "isNew": false,
+    "inStock": true
+  },
+  {
+    "id": "chx-014",
+    "slug": "heavyweight-oatmeal-loopback-hoodie",
+    "name": "Heavyweight Oatmeal Loopback Hoodie",
+    "brand": "Kuro Studio",
+    "category": "Men",
+    "price": 175,
+    "rating": 4.9,
+    "reviewCount": 142,
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": [
+      { "name": "Raw Oatmeal", "hex": "#CFC5B4" },
+      { "name": "Washed Charcoal", "hex": "#2B2C2F" },
+      { "name": "Rust", "hex": "#C44D1E" }
+    ],
+    "image": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "imageClass": "object-[50%_24%] scale-140 saturate-90",
+    "hoverImage": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "hoverImageClass": "object-top",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Heavyweight Oatmeal Loopback Hoodie layered", "className": "object-[50%_24%] scale-140" },
+      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Full bomber layering look", "className": "object-top" }
+    ],
+    "description": "540gsm organic French terry hoodie garment-dyed in raw unbleached oatmeal, finished with a double-layered structured hood and zero drawstrings.",
+    "details": [
+      "100% Organic Loopback Cotton (540gsm)",
+      "Boxy cropped architectural fit",
+      "Double-lined sculptural hood",
+      "Pre-shrunk and enzyme washed in Portugal"
+    ],
+    "featured": false,
+    "trending": false,
+    "isNew": true,
+    "inStock": true
+  },
+  {
+    "id": "chx-015",
+    "slug": "noir-ribbed-mockneck-knit",
+    "name": "Noir Fisherman Rib Mockneck",
+    "brand": "Vaelor",
+    "category": "Men",
+    "price": 210,
+    "rating": 4.8,
+    "reviewCount": 67,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": [
+      { "name": "Pitch Black", "hex": "#121213" },
+      { "name": "Stone", "hex": "#A89E91" }
+    ],
+    "image": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg",
+    "imageClass": "object-[50%_28%] scale-145",
+    "hoverImage": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg",
+    "hoverImageClass": "object-top grayscale-[25%]",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Noir Fisherman Rib Mockneck closeup", "className": "object-[50%_28%] scale-145" },
+      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Paired under oatmeal overcoat", "className": "object-top" }
+    ],
+    "description": "Dense 5-gauge fisherman rib mockneck knitted in lofty merino-cashmere yarn for tactile depth beneath tailored coats or worn solo.",
+    "details": [
+      "85% Extrafine Merino Wool, 15% Cashmere",
+      "Chunky vertical fisherman rib structure",
+      "High saddle-shoulder shaping",
+      "Hand wash cold, dry flat"
+    ],
+    "featured": false,
+    "trending": false,
+    "isNew": false,
+    "inStock": true
+  },
+  {
+    "id": "chx-016",
+    "slug": "sculpted-pointed-heel-boot",
+    "name": "Vesper Pointed Leather Ankle Boot",
+    "brand": "Solstice Lab",
+    "category": "Footwear",
+    "price": 345,
+    "originalPrice": 440,
+    "rating": 4.9,
+    "reviewCount": 49,
+    "sizes": ["36", "37", "38", "39", "40", "41"],
+    "colors": [
+      { "name": "Onyx Leather", "hex": "#151517" },
+      { "name": "Espresso", "hex": "#3D2B22" }
+    ],
+    "image": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg",
+    "imageClass": "object-bottom scale-145",
+    "hoverImage": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
+    "hoverImageClass": "object-[24%_55%]",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Vesper Pointed Leather Ankle Boot styled", "className": "object-bottom scale-145" },
+      { "src": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Editorial studio leather study", "className": "object-left" }
+    ],
+    "description": "Sharp architectural pointed-toe ankle boot cut from supple Italian lambskin with an angled 55mm architectural kitten-block heel.",
+    "details": [
+      "100% Supple Italian Nappa Leather",
+      "55mm sculpted angled heel for all-day balance",
+      "Concealed inner-ankle YKK Excella zipper",
+      "Leather sole with protective rubber forepart"
+    ],
+    "featured": false,
+    "trending": false,
+    "isNew": true,
+    "inStock": true
+  },
+  {
+    "id": "chx-017",
+    "slug": "terrain-lug-tactical-runner",
+    "name": "Terrain Lug Tactical Sneaker",
+    "brand": "Solstice Lab",
+    "category": "Footwear",
+    "price": 275,
+    "originalPrice": 350,
+    "rating": 4.7,
+    "reviewCount": 82,
+    "sizes": ["39", "40", "41", "42", "43", "44", "45"],
+    "colors": [
+      { "name": "Triple Black", "hex": "#141416" },
+      { "name": "Ash", "hex": "#7D7C7A" }
+    ],
+    "image": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "imageClass": "object-bottom scale-150",
+    "hoverImage": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
+    "hoverImageClass": "object-center",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Terrain Lug Tactical Sneaker worn", "className": "object-bottom scale-150" },
+      { "src": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Footwear archive comparison", "className": "object-center" }
+    ],
+    "description": "Aggressive trail-inspired urban sneaker featuring ballistic ripstop mesh, tonal nubuck overlays, and an exaggerated sculpted wrap-around rubber sole.",
+    "details": [
+      "Ballistic Cordura mesh + nubuck leather panels",
+      "Dual-density shock-absorbing EVA midsole",
+      "Exaggerated molded traction rubber outsole",
+      "Quick-cinch matte nylon cord laces"
+    ],
+    "featured": false,
+    "trending": false,
+    "isNew": false,
+    "inStock": true
+  },
+  {
+    "id": "chx-018",
+    "slug": "monochrome-storm-overcoat",
+    "name": "Monochrome Storm Belted Coat",
+    "brand": "CHICX Atelier",
+    "category": "Women",
+    "price": 430,
+    "originalPrice": 560,
+    "rating": 4.9,
+    "reviewCount": 41,
+    "sizes": ["XS", "S", "M", "L"],
+    "colors": [
+      { "name": "Ash Monochrome", "hex": "#4A4B4E" },
+      { "name": "Noir", "hex": "#131315" }
+    ],
+    "image": "/src/assets/images/chicx_hero_center_1796156299725.jpg",
+    "imageClass": "object-top grayscale contrast-110",
+    "hoverImage": "/src/assets/images/chicx_hero_center_1796156299725.jpg",
+    "hoverImageClass": "object-center grayscale contrast-125 scale-110",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Monochrome Storm Belted Coat editorial", "className": "object-top grayscale contrast-110" },
+      { "src": "/src/assets/images/chicx_hero_center_1796156299725.jpg", "alt": "Detail of belted waist", "className": "object-center grayscale scale-125" }
+    ],
+    "description": "Limited monochrome capsule edition of our signature belted trench, cut in brushed charcoal herringbone wool with oversized storm lapels.",
+    "details": [
+      "100% Brushed Herringbone Virgin Wool",
+      "Oversized notched storm collar and epaulets",
+      "Deep gusseted back vent",
+      "Numbered capsule edition of 250 pieces"
+    ],
+    "featured": false,
+    "trending": false,
+    "isNew": false,
+    "inStock": true
+  },
+  {
+    "id": "chx-019",
+    "slug": "editorial-noir-tailored-blazer",
+    "name": "Atelier Noir Structured Blazer",
+    "brand": "CHICX Atelier",
+    "category": "Women",
+    "price": 325,
+    "originalPrice": 420,
+    "rating": 4.8,
+    "reviewCount": 66,
+    "sizes": ["XS", "S", "M", "L"],
+    "colors": [
+      { "name": "Obsidian", "hex": "#18181B" },
+      { "name": "Warm Taupe", "hex": "#9E8F7E" }
+    ],
+    "image": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg",
+    "imageClass": "object-top grayscale contrast-115",
+    "hoverImage": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg",
+    "hoverImageClass": "object-[50%_26%] grayscale scale-115",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Atelier Noir Structured Blazer portrait", "className": "object-top grayscale contrast-115" },
+      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Double breasted tailoring detail", "className": "object-[50%_30%] grayscale scale-125" }
+    ],
+    "description": "Sharp evening-to-day tailored jacket sculpted in pitch-black barathea wool with elongated sleeves, architectural shoulder line, and matte corozo buttons.",
+    "details": [
+      "100% Super 120s Barathea Wool",
+      "Peak lapels with hand-finished pick stitching",
+      "Internal breast pocket + two flap pockets",
+      "Tailored in Milan"
+    ],
+    "featured": false,
+    "trending": false,
+    "isNew": false,
+    "inStock": true
+  },
+  {
+    "id": "chx-020",
+    "slug": "minimal-calfskin-crossbody-folio",
+    "name": "Axis Structured Leather Folio",
+    "brand": "Noir Form",
+    "category": "Accessories",
+    "price": 290,
+    "originalPrice": 360,
+    "rating": 4.8,
+    "reviewCount": 34,
+    "sizes": ["OS"],
+    "colors": [
+      { "name": "Jet Black", "hex": "#131315" },
+      { "name": "Taupe", "hex": "#8C7F72" }
+    ],
+    "image": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "imageClass": "object-[50%_38%] grayscale contrast-110 scale-110",
+    "hoverImage": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "hoverImageClass": "object-center grayscale",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Axis Structured Leather Folio studio view", "className": "object-[50%_38%] grayscale contrast-110 scale-110" },
+      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Hardware and stone styling", "className": "object-center" }
+    ],
+    "description": "Slim architectural leather carryall with crisp edge-painted seams, hidden exterior slip pocket, and minimalist brushed nickel hardware.",
+    "details": [
+      "100% Vegetable-Tanned Calf Leather",
+      "Fits 13-inch tablet and everyday essentials",
+      "Edge-painted by hand in 4 coats",
+      "Detachable slim crossbody strap"
+    ],
+    "featured": false,
+    "trending": false,
+    "isNew": false,
+    "inStock": true
+  },
+  {
+    "id": "chx-021",
+    "slug": "charcoal-monolith-overcoat",
+    "name": "Charcoal Monolith Wool Coat",
+    "brand": "Vaelor",
+    "category": "Men",
+    "price": 470,
+    "originalPrice": 610,
+    "rating": 4.9,
+    "reviewCount": 58,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": [
+      { "name": "Shadow Charcoal", "hex": "#2B2C2F" },
+      { "name": "Stone", "hex": "#BEB2A1" }
+    ],
+    "image": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg",
+    "imageClass": "object-top grayscale contrast-115 brightness-90",
+    "hoverImage": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg",
+    "hoverImageClass": "object-[50%_30%] grayscale scale-115",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Charcoal Monolith Wool Coat editorial", "className": "object-top grayscale contrast-115 brightness-90" },
+      { "src": "/src/assets/images/chicx_men_tailoring_1796156300748.jpg", "alt": "Wool texture detail", "className": "object-[50%_26%] grayscale scale-125" }
+    ],
+    "description": "Full-length double-faced wool overcoat dyed in deep architectural charcoal with minimal notch lapels and relaxed tailored drape.",
+    "details": [
+      "100% Double-Faced Melton Wool (580gsm)",
+      "Hand-finished blind seams throughout",
+      "Single back vent for stride ease",
+      "Dry clean only"
+    ],
+    "featured": false,
+    "trending": false,
+    "isNew": false,
+    "inStock": true
+  },
+  {
+    "id": "chx-022",
+    "slug": "archive-monochrome-bomber",
+    "name": "Archive Technical Cropped Bomber",
+    "brand": "Kuro Studio",
+    "category": "Men",
+    "price": 390,
+    "originalPrice": 510,
+    "rating": 4.8,
+    "reviewCount": 44,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": [
+      { "name": "Graphite", "hex": "#2A2B2E" },
+      { "name": "Burnt Umber", "hex": "#6D3B26" }
+    ],
+    "image": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "imageClass": "object-top grayscale contrast-115",
+    "hoverImage": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg",
+    "hoverImageClass": "object-[50%_25%] grayscale scale-120",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Archive Technical Cropped Bomber studio", "className": "object-top grayscale contrast-115" },
+      { "src": "/src/assets/images/chicx_streetwear_outerwear_1796156302623.jpg", "alt": "Cropped hem and pocket detail", "className": "object-[50%_30%] grayscale scale-125" }
+    ],
+    "description": "Structured cropped silhouette cut from waxed Japanese technical twill with insulated baffles and matte oxidized metal zippers.",
+    "details": [
+      "Water-repellent waxed Japanese nylon-cotton twill",
+      "Lightweight recycled PrimaLoft fill",
+      "Heavy rib knit collar, cuffs, and hem",
+      "Interior security zip pocket"
+    ],
+    "featured": false,
+    "trending": false,
+    "isNew": false,
+    "inStock": true
+  },
+  {
+    "id": "chx-023",
+    "slug": "studio-leather-derby-boot",
+    "name": "Atelier Monochrome Chelsea Boot",
+    "brand": "Solstice Lab",
+    "category": "Footwear",
+    "price": 295,
+    "originalPrice": 385,
+    "rating": 4.8,
+    "reviewCount": 61,
+    "sizes": ["38", "39", "40", "41", "42", "43", "44"],
+    "colors": [
+      { "name": "Pitch Black", "hex": "#121213" },
+      { "name": "Concrete", "hex": "#858585" }
+    ],
+    "image": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
+    "imageClass": "object-center grayscale contrast-115",
+    "hoverImage": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg",
+    "hoverImageClass": "object-[24%_55%] grayscale scale-115",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Atelier Monochrome Chelsea Boot on concrete", "className": "object-center grayscale contrast-115" },
+      { "src": "/src/assets/images/chicx_footwear_editorial_1796156304184.jpg", "alt": "Side profile leather detail", "className": "object-[24%_55%] grayscale scale-120" }
+    ],
+    "description": "Monochrome architectural footwear capsule pairing storm-welted smooth calfskin uppers with an ultra-grippy sculpted commuter lug sole.",
+    "details": [
+      "Smooth vegetable-tanned European calfskin",
+      "Storm-welted weather-sealed construction",
+      "Memory-foam ergonomic leather insole",
+      "Made in Portugal"
+    ],
+    "featured": false,
+    "trending": false,
+    "isNew": false,
+    "inStock": true
+  },
+  {
+    "id": "chx-024",
+    "slug": "sculpted-hoop-duo-earrings",
+    "name": "Sculpted Vermeil Arch Hoops",
+    "brand": "Noir Form",
+    "category": "Accessories",
+    "price": 145,
+    "rating": 4.9,
+    "reviewCount": 76,
+    "sizes": ["OS"],
+    "colors": [
+      { "name": "Warm Gold Vermeil", "hex": "#C8A464" },
+      { "name": "Brushed Silver", "hex": "#C8CACC" }
+    ],
+    "image": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg",
+    "imageClass": "object-[50%_10%] scale-150",
+    "hoverImage": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg",
+    "hoverImageClass": "object-[76%_74%] scale-140",
+    "gallery": [
+      { "src": "/src/assets/images/chicx_women_terracotta_1796156302960.jpg", "alt": "Sculpted Vermeil Arch Hoops worn editorial", "className": "object-[50%_10%] scale-150" },
+      { "src": "/src/assets/images/chicx_accessories_editorial_1796156302751.jpg", "alt": "Jewelry studio styling", "className": "object-[76%_74%] scale-140" }
+    ],
+    "description": "Featherweight hollow-cast architectural hoops plated in thick 18k recycled gold vermeil over sterling silver with seamless hinge clasps.",
+    "details": [
+      "2.5-micron 18k Recycled Gold Vermeil over 925 Silver",
+      "Hypoallergenic solid sterling posts",
+      "Diameter: 28mm; Weight: 4.2g per hoop",
+      "Delivered in matte black presentation box"
+    ],
+    "featured": false,
+    "trending": false,
+    "isNew": true,
+    "inStock": true
+  }
+]
